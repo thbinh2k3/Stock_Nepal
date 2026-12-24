@@ -1,0 +1,6 @@
+{
+  "name": "Fieldstock",
+  "description": "A calm, fast stock desk for warehouse teams managing 1,000+ SKUs: log Stock IN/OUT moves, review paper logbook photos, run cycle counts, and trace item lineage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
